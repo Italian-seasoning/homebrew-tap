@@ -1,6 +1,6 @@
 cask "runway" do
-  version "4.0.9"
-  sha256 "c858c525ece38ec5393096f593cb2c2f096d844a5ff4e78a2eee17901e094158"
+  version "4.2.3"
+  sha256 "e383f717ed4fb7a4cfe534f17e9e1528c1688ac08f08df8871a0f0e7c0e9428d"
 
   url "https://github.com/Italian-seasoning/CodexUsageMonitor/releases/download/v#{version}/Runway-#{version}-macOS.zip"
   name "Runway"

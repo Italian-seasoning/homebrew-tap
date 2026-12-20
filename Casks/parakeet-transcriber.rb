@@ -1,6 +1,6 @@
 cask "parakeet-transcriber" do
-  version "1.3.1"
-  sha256 "33ea9b09c70401af5932c57b4240836fc3caa778e7253b83856caf166c0e2bdb"
+  version "1.4"
+  sha256 "f8ba8333a379fc5578ab55357fd5b4834d618fa1a49d3bb8c691c66f2c97216e"
 
   url "https://github.com/Italian-seasoning/ParakeetTranscriber/releases/download/v#{version}/Parakeet-Transcriber-#{version}.zip"
   name "Parakeet Transcriber"
